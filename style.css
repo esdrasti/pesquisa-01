@@ -1,0 +1,220 @@
+:root {
+  --primary-color: #0d6efd;
+  --bg-color: #e9ecef;
+  /* Darker background for contrast */
+  --surface-color: #ffffff;
+  --text-primary: #212529;
+  --text-secondary: #6c757d;
+  --border-radius: 12px;
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  line-height: 1.6;
+  padding: 15px;
+  /* Add padding to body for mobile */
+}
+
+/* Header */
+header {
+  background: var(--surface-color);
+  padding: 20px;
+  border-radius: var(--border-radius);
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+h1 {
+  color: var(--primary-color);
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+}
+
+/* Question Cards */
+.form-group {
+  background: var(--surface-color);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+}
+
+label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #343a40;
+  line-height: 1.4;
+}
+
+/* Inputs */
+input[type="text"],
+select {
+  width: 100%;
+  padding: 12px;
+  /* Large touch target */
+  border: 2px solid #ced4da;
+  border-radius: 8px;
+  font-size: 16px;
+  background: #f8f9fa;
+}
+
+input[type="text"]:focus {
+  border-color: var(--primary-color);
+  background: #fff;
+  outline: none;
+}
+
+/* Option Cards (Radio Buttons) */
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.radio-option {
+  display: block;
+  /* Full width */
+  position: relative;
+  padding: 15px;
+  background: #fff;
+  border: 2px solid #dee2e6;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Hide actual radio */
+.radio-option input {
+  position: absolute;
+  opacity: 0;
+}
+
+/* Selected State */
+.radio-option:has(input:checked) {
+  border-color: var(--primary-color);
+  background-color: #e7f1ff;
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+/* Visual checkmark indicator */
+.radio-option::after {
+  content: "";
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  border: 2px solid #adb5bd;
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+
+.radio-option:has(input:checked)::after {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  box-shadow: inset 0 0 0 4px #fff;
+  /* Donut effect */
+}
+
+/* Buttons */
+.primary-btn {
+  display: block;
+  width: 100%;
+  padding: 18px;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 6px rgba(13, 110, 253, 0.2);
+}
+
+.primary-btn:active {
+  transform: translateY(1px);
+}
+
+/* Admin Panel */
+#admin-panel {
+  background: white;
+  padding: 20px;
+  border-radius: var(--border-radius);
+  margin-top: 30px;
+}
+
+.secondary-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+#report-btn {
+  background-color: #17a2b8;
+}
+
+#pdf-btn {
+  background-color: #dc3545;
+}
+
+/* Report */
+#report-container {
+  margin-top: 20px;
+}
+
+.stat-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.stat-label {
+  display: block;
+  color: #666;
+  font-size: 0.9em;
+}
+
+.stat-value {
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+@media (min-width: 768px) {
+
+  /* Desktop tweaks */
+  body {
+    padding: 40px;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .radio-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}

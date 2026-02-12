@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Pesquisa de Opinião - Paulista 2026</title>
+    <link rel="stylesheet" href="style.mobile.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0d6efd">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>PAULISTA - Janeiro de 2026</h1>
+            <p>Pesquisa de Opinião Pública</p>
+        </header>
+
+        <form id="surveyForm">
+            <!-- Demographics -->
+            <div class="form-group">
+                <label for="bairro">Bairro:</label>
+                <input type="text" id="bairro" name="bairro" value="Maranguape II" required>
+            </div>
+
+            <div class="form-group">
+                <label for="rua">Rua:</label>
+                <input type="text" id="rua" name="rua" required>
+            </div>
+
+            <div class="form-group">
+                <label>Faixa Etária:</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="faixa_etaria" value="16-30" required>
+                        16-30</label>
+                    <label class="radio-option"><input type="radio" name="faixa_etaria" value="31-50"> 31-50</label>
+                    <label class="radio-option"><input type="radio" name="faixa_etaria" value="50+"> 50 acima</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Sexo:</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="sexo" value="M" required> M</label>
+                    <label class="radio-option"><input type="radio" name="sexo" value="F"> F</label>
+                </div>
+            </div>
+
+            <!-- Questions -->
+            <div class="form-group">
+                <label>1 - Como você avalia o governo do presidente Lula?</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="q1" value="APROVA"> APROVA</label>
+                    <label class="radio-option"><input type="radio" name="q1" value="DESAPROVA"> DESAPROVA</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>2 - Como você avalia o governo da governadora de Pernambuco, Raquel Lyra?</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="q2" value="APROVA"> APROVA</label>
+                    <label class="radio-option"><input type="radio" name="q2" value="DESAPROVA"> DESAPROVA</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>3 - Você aprova ou desaprova o trabalho do prefeito Severino Ramos em Paulista?</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="q3" value="APROVA"> APROVA</label>
+                    <label class="radio-option"><input type="radio" name="q3" value="DESAPROVA"> DESAPROVA</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="q4">4 - Se a eleição fosse hoje, quem você gostaria de ver prefeito do Paulista?</label>
+                <input type="text" id="q4" name="q4">
+            </div>
+
+            <div class="form-group">
+                <label>5 - Se os candidatos fossem esses, em quem você votaria para prefeito?</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="q5" value="Lívia Álvaro"> Lívia Álvaro</label>
+                    <label class="radio-option"><input type="radio" name="q5" value="Vereador Raul Silva"> Vereador Raul
+                        Silva</label>
+                    <label class="radio-option"><input type="radio" name="q5" value="Vereador Eudes Farias"> Vereador
+                        Eudes Farias</label>
+                    <label class="radio-option"><input type="radio" name="q5" value="Felipe do Veneza"> Felipe do
+                        Veneza</label>
+                    <label class="radio-option"><input type="radio" name="q5" value="Fabiano Santos"> Fabiano Santos
+                        (Sec. de Governo)</label>
+                    <label class="radio-option"><input type="radio" name="q5" value="Júnior Matuto"> Júnior
+                        Matuto</label>
+                    <label class="radio-option"><input type="radio" name="q5" value="Indeciso"> Indeciso</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="q6">6 - Se a eleição para deputado estadual fosse hoje, quem você votaria?</label>
+                <input type="text" id="q6" name="q6">
+            </div>
+
+            <div class="form-group">
+                <label>7 - Dentre esses candidatos, em quem você votaria para deputado estadual?</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="q7" value="Júnior Matuto"> Júnior
+                        Matuto</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Irmã Iolanda"> Irmã Iolanda</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Amanda Ramos"> Amanda Ramos</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Mário Ricardo"> Mário
+                        Ricardo</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Gleide Ângelo"> Gleide
+                        Ângelo</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="César Ramos"> César Ramos</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Rebeca Lucena"> Rebeca
+                        Lucena</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Pastor Júnior Tércio"> Pastor
+                        Júnior Tércio</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Flavinho Gadelha"> Flavinho
+                        Gadelha</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Francismar"> Francismar</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Marinalva Gonçalves"> Marinalva
+                        Gonçalves</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Prof. Lupércio"> Prof.
+                        Lupércio</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Sebastião Oliveira"> Sebastião
+                        Oliveira</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Breno Araújo"> Breno Araújo</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Sargento Moura"> Sargento
+                        Moura</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Zé de Irmã Têca"> Zé de Irmã
+                        Têca</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Gustavo Gouveia"> Gustavo
+                        Gouveia</label>
+                    <label class="radio-option"><input type="radio" name="q7" value="Indeciso"> Indeciso</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="q8">8 - Se a eleição fosse hoje, em quem você votaria para deputado federal?</label>
+                <input type="text" id="q8" name="q8">
+            </div>
+
+            <div class="form-group">
+                <label>9 - Se os candidatos fossem estes, em quem você votaria para deputado federal?</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="q9" value="Pedro Campos"> Pedro Campos</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Marcelo Gouveia"> Marcelo
+                        Gouveia</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Ver. Raul Silva"> Ver. Raul
+                        Silva</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Lívia Álvaro"> Lívia Álvaro</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Yves Ribeiro"> Yves Ribeiro</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Clarissa Tércio"> Clarissa
+                        Tércio</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Túlio Gadelha"> Túlio
+                        Gadelha</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Júnior Uchôa"> Júnior Uchôa</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Daniel Coelho"> Daniel
+                        Coelho</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Felipe Carreras"> Felipe
+                        Carreras</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Marília Arraes"> Marília
+                        Arraes</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="André Ferreira"> André
+                        Ferreira</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Clodoaldo Magalhães"> Clodoaldo
+                        Magalhães</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Gabriel Porto"> Gabriel
+                        Porto</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Carlos Veras"> Carlos Veras</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Valdemar Oliveira"> Valdemar
+                        Oliveira</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Marcely do Aquarela"> Marcely do
+                        Aquarela</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Dr. Vinicius Campos"> Dr. Vinicius
+                        Campos</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Eriberto Medeiros"> Eriberto
+                        Medeiros</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Bispo Ossésio Silva"> Bispo Ossésio
+                        Silva</label>
+                    <label class="radio-option"><input type="radio" name="q9" value="Indeciso"> Indeciso</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>10 - Se a eleição para senador fosse hoje, sendo esses os candidatos, em quem você
+                    votaria?</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="q10" value="Eduardo da Fonte"> Eduardo da
+                        Fonte</label>
+                    <label class="radio-option"><input type="radio" name="q10" value="Humberto Costa"> Humberto
+                        Costa</label>
+                    <label class="radio-option"><input type="radio" name="q10" value="Marília Arraes"> Marília
+                        Arraes</label>
+                    <label class="radio-option"><input type="radio" name="q10" value="Miguel Coelho"> Miguel
+                        Coelho</label>
+                    <label class="radio-option"><input type="radio" name="q10" value="Silvio Costa Filho"> Silvio Costa
+                        Filho</label>
+                    <label class="radio-option"><input type="radio" name="q10" value="Anderson Ferreira"> Anderson
+                        Ferreira</label>
+                    <label class="radio-option"><input type="radio" name="q10" value="Indeciso"> Indeciso</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>11 - E se as eleições para governador fossem hoje, sendo esses os candidatos, em quem você
+                    votaria?</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="q11" value="Raquel Lyra"> Raquel Lyra</label>
+                    <label class="radio-option"><input type="radio" name="q11" value="João Campos"> João Campos</label>
+                    <label class="radio-option"><input type="radio" name="q11" value="Eduardo Moura"> Eduardo
+                        Moura</label>
+                    <label class="radio-option"><input type="radio" name="q11" value="Indeciso"> Indeciso</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>12 - E se as eleições para presidente fossem hoje, sendo esses os candidatos, em quem você
+                    votaria?</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="q12" value="Lula"> Lula</label>
+                    <label class="radio-option"><input type="radio" name="q12" value="Flávio Bolsonaro"> Flávio
+                        Bolsonaro</label>
+                    <label class="radio-option"><input type="radio" name="q12" value="Indeciso"> Indeciso</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="q13">13 - Qual o líder político da cidade do Paulista que você mais admira?</label>
+                <input type="text" id="q13" name="q13">
+            </div>
+
+            <div class="form-group">
+                <label>14 - Dentre os últimos prefeitos que já administraram e administram até hoje o município do
+                    Paulista, quem você achar ter sido ou ser o melhor da história?</label>
+                <div class="radio-group">
+                    <label class="radio-option"><input type="radio" name="q14" value="Ramos"> Ramos</label>
+                    <label class="radio-option"><input type="radio" name="q14" value="Yves"> Yves</label>
+                    <label class="radio-option"><input type="radio" name="q14" value="Júnior Matuto"> Júnior
+                        Matuto</label>
+                    <label class="radio-option"><input type="radio" name="q14" value="Speck"> Speck</label>
+                    <label class="radio-option"><input type="radio" name="q14" value="Ademir Cunha"> Ademir
+                        Cunha</label>
+                    <label class="radio-option"><input type="radio" name="q14" value="Geraldo Pinho Alves"> Geraldo
+                        Pinho Alves</label>
+                    <label class="radio-option"><input type="radio" name="q14" value="Não sabe"> Não sabe</label>
+                </div>
+            </div>
+
+            <button type="submit" class="primary-btn">Enviar Resposta</button>
+        </form>
+
+        <div id="admin-panel">
+            <h2>Área Administrativa</h2>
+            <p>Total de pesquisas coletadas: <span id="survey-count">0</span></p>
+            <div style="margin-top: 10px;">
+                <button id="export-btn" class="secondary-btn">Exportar CSV</button>
+                <button id="report-btn" class="secondary-btn" style="background-color: #17a2b8;">Gerar
+                    Relatório</button>
+                <button id="pdf-btn" class="secondary-btn hidden" style="background-color: #dc3545;">Baixar PDF</button>
+                <button id="clear-btn" class="secondary-btn" style="background-color: #6c757d;">Limpar Dados</button>
+            </div>
+
+            <div id="report-container" class="hidden">
+                <!-- Report content will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js')
+                .then(reg => console.log('Service Worker registrado', reg))
+                .catch(err => console.log('Erro no SW', err));
+        }
+    </script>
+</body>
+
+</html>
